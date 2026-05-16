@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Amazon Clone</title>
+
+  <style>
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family:Arial, sans-serif;
+    }
+
+    body{
+      background:#eaeded;
+    }
+
+    /* NAVBAR */
+
+    .navbar{
+      height:60px;
+      background:#131921;
+      color:white;
+      display:flex;
+      align-items:center;
+      justify-content:space-between;
+      padding:0 20px;
+    }
+
+    .logo{
+      font-size:28px;
+      font-weight:bold;
+      color:#ff9900;
+    }
+
+    .search-box{
+      flex:1;
+      margin:0 20px;
+      display:flex;
+    }
+
+    .search-box input{
+      width:100%;
+      padding:10px;
+      border:none;
+      outline:none;
+      font-size:16px;
+    }
+
+    .search-box button{
+      width:50px;
+      border:none;
+      background:#febd69;
+      cursor:pointer;
+      font-size:18px;
+    }
+
+    .nav-links{
+      display:flex;
+      gap:20px;
+      font-size:14px;
+    }
+
+    .nav-links div{
+      cursor:pointer;
+    }
+
+    /* HERO */
+
+    .hero{
+      background:url('https://images.unsplash.com/photo-1523275335684-37898b6baf30?q=80&w=1600&auto=format&fit=crop') center/cover;
+      height:350px;
+      display:flex;
+      align-items:flex-end;
+      justify-content:center;
+    }
+
+    .hero-msg{
+      background:white;
+      padding:15px 20px;
+      margin-bottom:25px;
+      width:90%;
+      text-align:center;
+      font-size:14px;
+    }
+
+    /* PRODUCTS */
+
+    .products{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+      gap:20px;
+      padding:20px;
+    }
+
+    .card{
+      background:white;
+      padding:20px;
+      border-radius:8px;
+      transition:0.3s;
+    }
+
+    .card:hover{
+      transform:translateY(-5px);
+      box-shadow:0 4px 10px rgba(0,0,0,0.2);
+    }
+
+    .card img{
+      width:100%;
+      height:220px;
+      object-fit:cover;
+      margin:15px 0;
+    }
+
+    .card h2{
+      font-size:20px;
+    }
+
+    .price{
+      color:#b12704;
+      font-size:20px;
+      margin:10px 0;
+      font-weight:bold;
+    }
+
+    .btn{
+      width:100%;
+      padding:10px;
+      border:white;
+      background:#ffd814;
+      border-radius:20px;
+      cursor:pointer;
+      font-size:15px;
+      transition:0.3s;
+    }
+
+    .btn:hover{
+      background:#f7ca00;
+    }
+
+    /* FOOTER */
+
+    footer{
+      margin-top:30px;
+      background:#131921;
+      color:white;
+      text-align:center;
+      padding:20px;
+    }
+
+    /* MOBILE */
+
+    @media(max-width:700px){
+
+      .navbar{
+        flex-direction:column;
+        height:auto;
+        padding:10px;
+      }
+
+      .search-box{
+        width:100%;
+        margin:10px 0;
+      }
+
+      .nav-links{
+        width:100%;
+        justify-content:space-around;
+      }
+
+      .hero{
+        height:250px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- NAVBAR -->
+
+  <div class="navbar">
+    <div class="logo">amazon</div>
+
+    <div class="search-box">
+      <input type="text" placeholder="Search Amazon">
+      <button>🔍</button>
+    </div>
+
+    <div class="nav-links">
+      <div>
+        <p>Hello, Sign in</p>
+        <strong>Account</strong>
+      </div>
+
+      <div>
+        <p>Returns</p>
+        <strong>& Orders</strong>
+      </div>
+
+      <div>
+        <p>🛒</p>
+        <strong>Cart</strong>
+      </div>
+    </div>
+  </div>
+
+  <!-- HERO -->
+
+  <div class="hero">
+    <div class="hero-msg">
+      Welcome to Amazon Clone. Shop millions of products with fast delivery.
+    </div>
+  </div>
+
+  <!-- PRODUCTS -->
+
+  <div class="products">
+      
+      <div class="card">
+      <h2>Ear buds</h2>
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT1u7XUpgU_PWFtELHMibYom6prB1qRw26X8g&s">
+      <div class="price"><h5>starting from<h5>₹799</div>
+      <button class="btn">Add to Cart</button>
+    </div>
+
+     <div class="card">
+      <h2>Gym Equipment</h2>
+      <img src="https://bullrockfitness.com/wp-content/uploads/2025/02/Untitled-design-3-1024x1024.jpg">
+      <div class="price"><h5>starting from<h5>₹999</div>
+      <button class="btn">Add to Cart</button>
+    </div>
+     
+      <div class="card">
+      <h2>Rubix Cubes</h2>
+      <img src="https://m.media-amazon.com/images/I/81p-N6ln9gL._AC_UF1000,1000_QL80_.jpg">
+      <div class="price"><h5>starting from<h5>₹199</div>
+      <button class="btn">Add to Cart</button>
+    </div>
+    
+   <div class="card">
+      <h2>Trimmers</h2>
+      <img src="https://assets.myntassets.com/h_1440,q_75,w_1080/v1/assets/images/25731756/2023/11/2/682b1d7f-a9fb-45ff-bbff-006185e59f531698919785560-Philips-Men-Trimmer-9251698919785261-1.jpg">
+      <div class="price"><h5>starting from<h5>₹1,999</div>
+      <button class="btn">Add to Cart</button>
+    </div>
+
+       <div class="card">
+      <h2>Sunglass</h2>
+      <img src="https://sunglassic.com/cdn/shop/files/IMG_6269.jpg?v=1699335144&width=2000">
+      <div class="price"><h5>starting from<h5>₹150</div>
+      <button class="btn">Add to Cart</button>
+    </div>
+
+    <div class="card">
+      <h2>Smart Watch</h2>
+      <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?q=80&w=800&auto=format&fit=crop">
+      <div class="price"><h5>starting from<h5>₹1,999</div>
+      <button class="btn">Add to Cart</button>
+    </div>
+
+    <div class="card">
+      <h2>Clothings</h2>
+      <img src="https://www.shutterstock.com/image-photo/clothing-rack-displaying-assorted-vintage-260nw-2689993737.jpg">
+      <div class="price"><h5>starting from<h5>₹499</div>
+      <button class="btn">Add to Cart</button>
+    </div>
+    
+    <div class="card">
+  <h2>Gaming Mouse</h2>
+  <img src="https://images.unsplash.com/photo-1527814050087-3793815479db">
+  <div class="price"><h5>starting from<h5>₹899</div>
+  <button class="btn">Add to Cart</button>
+</div>
+
+    <div class="card">
+      <h2>Shoes</h2>
+      <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?q=80&w=800&auto=format&fit=crop">
+      <div class="price"><h5>starting from<h5>₹3,499</div>
+      <button class="btn">Add to Cart</button>
+    </div>
+
+    <div class="card">
+      <h2>ACER Laptops</h2>
+      <img src="https://images.unsplash.com/photo-1496181133206-80ce9b88a853?q=80&w=800&auto=format&fit=crop">
+      <div class="price"><h5>starting from<h5>₹49,999</div>
+      <button class="btn">Add to Cart</button>
+    </div>
+
+  </div>
+
+  <!-- FOOTER -->
+
+  <footer>
+    <p>© 2026 Amazon Clone | Made with HTML & CSS</p>
+  </footer>
+
+</body>
+</html>
